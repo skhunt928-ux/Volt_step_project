@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your VOLTSTEP account to shop performance footwear, track orders, and receive exclusive updates.">
+  <title>Register — VOLTSTEP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="auth-layout">
+    <!-- Left: Image -->
+    <div class="auth-image">
+      <img src="images/basketball.jpg" alt="Basketball player mid-jump, dramatic sports photography">
+      <div class="auth-image-overlay"></div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="auth-form-side">
+      <div class="auth-form-wrapper">
+        <a href="index.html" class="logo" aria-label="VOLTSTEP Home">
+          <div class="logo-icon" aria-hidden="true"></div>
+          <span class="logo-text">Voltstep</span>
+        </a>
+
+        <h1 class="auth-title">Create Your<br>Voltstep Account</h1>
+        <p class="auth-subtitle">Join the movement. Get access to exclusive releases, order tracking, and personalized recommendations.</p>
+
+        <form aria-label="Registration form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-firstname">First Name</label>
+              <input type="text" id="reg-firstname" name="firstname" class="form-control" placeholder="First name" required>
+            </div>
+            <div class="form-group">
+              <label for="reg-lastname">Last Name</label>
+              <input type="text" id="reg-lastname" name="lastname" class="form-control" placeholder="Last name" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-email">Email Address</label>
+              <input type="email" id="reg-email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-phone">Phone Number</label>
+              <input type="tel" id="reg-phone" name="phone" class="form-control" placeholder="+1 (555) 000-0000" autocomplete="tel" inputmode="tel" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-password">Password</label>
+              <input type="password" id="reg-password" name="password" class="form-control" placeholder="Create password" autocomplete="new-password" minlength="8" required>
+            </div>
+            <div class="form-group">
+              <label for="reg-confirm">Confirm Password</label>
+              <input type="password" id="reg-confirm" name="confirm" class="form-control" placeholder="Confirm password" autocomplete="new-password" required>
+            </div>
+          </div>
+
+          <div class="form-checkbox">
+            <input type="checkbox" id="reg-terms" name="terms" required>
+            <label for="reg-terms">I agree to the Terms &amp; Conditions</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+        </form>
+
+        <div class="form-footer">
+          <p>Already have an account? <a href="login.html" class="form-link">Login</a></p>
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+          <a href="index.html" style="font-size: 0.8125rem; color: var(--dark-gray); font-weight: 600;">← Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
